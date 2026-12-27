@@ -226,7 +226,7 @@ object AdditionalSubtypeUtils {
                 .setSubtypeMode("keyboard")
                 .setSubtypeExtraValue(extraValue)
                 .setSubtypeId(stableSubtypeId(localeStr, layoutName))
-                .setIsAuxiliary(false)
+                .setIsAuxiliary(true)
                 .setOverridesImplicitlyEnabledSubtype(false)
 
             if (supportsNameOverride) {

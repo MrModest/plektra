@@ -291,6 +291,7 @@ internal class ImeSubtypeRegistry(
                     .setSubtypeLocale(localeTag)
                     .setSubtypeMode("keyboard")
                     .setSubtypeExtraValue("noSuggestions=true")
+                    .setIsAuxiliary(true)
                     .build()
             }
 
